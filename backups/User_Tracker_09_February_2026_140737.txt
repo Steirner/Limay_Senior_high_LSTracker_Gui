@@ -1,0 +1,19 @@
+==============================================
+   AUTOMATIC BACKUP - ATTENDANCE SYSTEM
+==============================================
+Backup Time: 09 February 2026 14:07:37
+Computer: Solemnrelish (192.168.0.173)
+Total Students: 1
+Mode: OFFLINE
+==============================================
+
+ID: 1000
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 9 February 2026
+Time: 02:07 PM
+Submitted By: Prof. Maria Santos
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------

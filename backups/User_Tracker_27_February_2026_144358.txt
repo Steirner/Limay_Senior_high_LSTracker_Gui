@@ -1,0 +1,129 @@
+==============================================
+   AUTOMATIC BACKUP - ATTENDANCE SYSTEM
+==============================================
+Backup Time: 27 February 2026 14:43:58
+Computer: Solemnrelish (192.168.0.173)
+Total Students: 12
+Mode: ONLINE
+==============================================
+
+ID: 1001
+Name: matthew
+Age: 19
+Section: ACT_12A
+Status: Present
+Date Submitted: 6 February 2026
+Time: 03:47 PM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1004
+Name: Lunetta
+Age: 16
+Section: Wonderhoy
+Status: Present
+Date Submitted: 6 February 2026
+Time: 07:37 PM
+Submitted By: Student
+Computer: Solemnrelish (192.168.100.84)
+----------------------------------------------
+ID: 1005
+Name: matthew
+Age: 19
+Section: 11_ICT
+Status: Present
+Date Submitted: 9 February 2026
+Time: 04:06 PM
+Submitted By: Student
+Computer: Solemnrelish (10.156.213.40)
+----------------------------------------------
+ID: 1006
+Name: matthew
+Age: 19
+Section: ICT-11A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 10:24 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1007
+Name: Matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 10:24 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1008
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:17 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1009
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:22 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1010
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:26 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1011
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:27 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1012
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:27 AM
+Submitted By: Prof. Maria Santos
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1013
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:29 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1014
+Name: matthew
+Age: 19
+Section: Act-12A
+Status: Present
+Date Submitted: 10 February 2026
+Time: 11:41 AM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------

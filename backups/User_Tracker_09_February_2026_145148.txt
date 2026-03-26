@@ -1,0 +1,29 @@
+==============================================
+   AUTOMATIC BACKUP - ATTENDANCE SYSTEM
+==============================================
+Backup Time: 09 February 2026 14:51:48
+Computer: Solemnrelish (192.168.0.173)
+Total Students: 2
+Mode: ONLINE
+==============================================
+
+ID: 1001
+Name: matthew
+Age: 19
+Section: ACT_12A
+Status: Present
+Date Submitted: 6 February 2026
+Time: 03:47 PM
+Submitted By: Student
+Computer: Solemnrelish (192.168.0.173)
+----------------------------------------------
+ID: 1004
+Name: Lunetta
+Age: 16
+Section: Wonderhoy
+Status: Present
+Date Submitted: 6 February 2026
+Time: 07:37 PM
+Submitted By: Student
+Computer: Solemnrelish (192.168.100.84)
+----------------------------------------------

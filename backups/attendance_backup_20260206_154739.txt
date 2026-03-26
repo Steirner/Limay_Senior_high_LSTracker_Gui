@@ -1,0 +1,10 @@
+==============================================
+   AUTOMATIC BACKUP - ATTENDANCE SYSTEM
+==============================================
+Backup Time: 2026-02-06 15:47:39
+Computer: Solemnrelish (192.168.0.173)
+Total Students: 2
+==============================================
+
+ID: 1000 | Name: matthew | Section: act-12A | Status: Present | Computer: Solemnrelish (192.168.0.173)
+ID: 1001 | Name: matthew | Section: ACT_12A | Status: Present | Computer: Solemnrelish (192.168.0.173)
